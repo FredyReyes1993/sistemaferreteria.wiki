@@ -1,0 +1,1 @@
+https://lucid.app/lucidchart/invitations/accept/inv_1f6ed9fd-cb1d-4c37-8041-44b44521230f?viewport_loc=-273%2C-17%2C2567%2C1267%2C0_0
